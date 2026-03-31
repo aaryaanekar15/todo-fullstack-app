@@ -1,0 +1,60 @@
+body {
+    align-items:center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 0;
+}
+
+.login-container {
+    
+    align-items:center;
+    justify-content: center;
+    background-color: #f0f0f0;
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    text-align: center;
+    text-shadow: #333;
+}
+
+.home-container{
+    background-color: #f0f0f0;
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    text-align: center;
+    text-shadow: #333;
+}
+
+.login-title {
+    text-align: center;
+    text-shadow: #333;
+}
+
+h1 {
+    color: #333;
+}
+
+button {
+    background-color: #4caf50;
+    color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.register {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.tasks {
+    text-align: left;
+}
+
+.button-del{
+    margin-left: 20px;
+}
